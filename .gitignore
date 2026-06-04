@@ -1,0 +1,28 @@
+# Зависимости (если позже добавите)
+node_modules/
+.env
+*.log
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Системные файлы Mac/ Linux (если понадобится)
+.DS_Store
+.directory
+
+# Редакторы кода
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Временные файлы
+*.tmp
+*.temp
+*.cache
+
+# Локальные настройки
+.local/

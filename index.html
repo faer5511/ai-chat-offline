@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Чат - Тёмно-фиолетовый</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Модальное окно входа -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <h2>🔐 Добро пожаловать</h2>
+            <input type="text" id="login" placeholder="Логин">
+            <input type="password" id="password" placeholder="Пароль">
+            <div class="buttons">
+                <button id="loginBtn">Войти</button>
+                <button id="registerBtn">Зарегистрироваться</button>
+            </div>
+            <div class="google-hint">🔜 Вход через Google (будет позже)</div>
+        </div>
+    </div>
+
+    <!-- Основной чат -->
+    <div class="chat-container" id="chatContainer" style="display: none;">
+        <div class="chat-header">
+            <h2>🤖 AI Чат Помощник</h2>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">Привет! Я твой ИИ-помощник. Спроси меня о чём-нибудь 👋</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Напиши сообщение..." autocomplete="off">
+            <button id="sendBtn">📤 Отправить</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
